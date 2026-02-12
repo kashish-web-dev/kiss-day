@@ -1,0 +1,248 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiss Day Special 💋</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #ffd6e8; /* Baby Pink */
+    overflow-x: hidden;
+    text-align: center;
+    color: #a1005a;
+}
+
+/* Falling Kisses */
+.kiss {
+    position: fixed;
+    top: -10px;
+    font-size: 24px;
+    animation: fall linear infinite;
+}
+@keyframes fall {
+    to { transform: translateY(110vh); }
+}
+
+/* Hero */
+.hero {
+    padding: 100px 20px;
+}
+.hero h1 {
+    font-size: 50px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    background: #ff4d88;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    margin: 8px;
+}
+button:hover {
+    background: #ff1a66;
+    transform: scale(1.1);
+}
+
+/* Section */
+.section {
+    padding: 70px 20px;
+}
+
+/* Centered Love Message */
+.love-message {
+    max-width: 700px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* Popup Message */
+.popup-message {
+    opacity: 0;
+    margin-top: 15px;
+    font-size: 18px;
+    transition: all 0.5s ease;
+    color: #c6005c;
+    transform: translateY(10px);
+}
+.popup-message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Cards - 5 per row */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    perspective: 1000px;
+}
+.card-inner {
+    position: relative;
+    width: 100%;
+    height: 160px;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: white;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    padding: 15px;
+}
+.card-back {
+    transform: rotateY(180deg);
+    background: #ffb3d1;
+}
+
+/* Timeline */
+.timeline {
+    max-width: 600px;
+    margin: auto;
+}
+.timeline div {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+/* Flying Kiss */
+.flying-kiss {
+    position: fixed;
+    font-size: 30px;
+    animation: fly 2s linear forwards;
+}
+@keyframes fly {
+    to {
+        transform: translateY(-200px) scale(1.5);
+        opacity: 0;
+    }
+}
+
+/* Footer */
+.footer {
+    padding: 50px 20px;
+    font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+for(let i=0;i<20;i++){
+    let kiss = document.createElement("div");
+    kiss.className="kiss";
+    kiss.innerHTML="💋";
+    kiss.style.left=Math.random()*100+"vw";
+    kiss.style.animationDuration=(3+Math.random()*5)+"s";
+    document.body.appendChild(kiss);
+}
+</script>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Happy Kiss Day My Love 💋</h1>
+    <button onclick="unlock()">Tap to Unlock My Kiss 💕</button>
+    <p id="unlockMessage" class="popup-message"></p>
+</div>
+
+<script>
+function unlock(){
+    let msg = document.getElementById("unlockMessage");
+    msg.innerText = "My sweetest kiss is unlocked only for you 😘💖";
+    msg.classList.add("show");
+}
+</script>
+
+<!-- Love Message -->
+<div class="section">
+    <h2>My Heart Speaks 💌</h2>
+    <div class="love-message">
+        <p>
+        Every kiss from me carries my love, my trust, my forever.
+        When I think of you, I smile. When I see you, my heart races.
+        And when I imagine kissing you, the world feels perfect.
+        You are my happiness, my comfort, my always.
+        </p>
+    </div>
+</div>
+
+<!-- 10 Reasons -->
+<div class="section">
+    <h2>10 Reasons I Want to Kiss You 💋</h2>
+    <div class="cards">
+        <div class="card"><div class="card-inner"><div class="card-front">1. Your smile</div><div class="card-back">It melts my heart ❤️</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">2. Your hugs</div><div class="card-back">Feel like home 🤗</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">3. Your eyes</div><div class="card-back">They speak love 💕</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">4. Your voice</div><div class="card-back">So calming 😌</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">5. Your care</div><div class="card-back">Makes me feel safe 💖</div></div></div>
+
+        <div class="card"><div class="card-inner"><div class="card-front">6. Your laugh</div><div class="card-back">My favorite sound 😍</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">7. Your touch</div><div class="card-back">Electric spark ⚡</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">8. Your support</div><div class="card-back">Always by my side 🤝</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">9. Your love</div><div class="card-back">My greatest blessing 💝</div></div></div>
+        <div class="card"><div class="card-inner"><div class="card-front">10. You</div><div class="card-back">My forever 💍</div></div></div>
+    </div>
+</div>
+
+<!-- Choose Your Kiss -->
+<div class="section">
+    <h2>Choose Your Kiss 😘</h2>
+    <button onclick="showMessage('Forehead Kiss 😘 - For protection & forever love')">Forehead Kiss</button>
+    <button onclick="showMessage('Cheek Kiss 😚 - Full of sweetness')">Cheek Kiss</button>
+    <button onclick="showMessage('Neck Kiss 😘🔥 - Full of passion and closeness')">Neck Kiss</button>
+    <button onclick="showMessage('Surprise Kiss 😏 - Because I can’t resist you')">Surprise Kiss</button>
+    <p id="kissMessage" class="popup-message"></p>
+</div>
+
+<script>
+function showMessage(msg){
+    let message = document.getElementById("kissMessage");
+    message.innerText = msg;
+    message.classList.add("show");
+}
+</script>
+
+ 
+
+<!-- Ending -->
+<div class="footer">
+    <h2>One day, this virtual kiss will turn into real ones forever 💍💋</h2>
+    <button onclick="sealPromise()">Seal This Promise</button>
+    <p id="promiseMessage" class="popup-message"></p>
+</div>
+
+<script>
+function sealPromise(){
+    let msg = document.getElementById("promiseMessage");
+    msg.innerText = "Forever Yours, today, tomorrow and always 💍💖";
+    msg.classList.add("show");
+}
+</script>
+
+</body>
+</html>
